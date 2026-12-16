@@ -61,7 +61,9 @@ export default function Home() {
 
     useEffect(() => {
         const productTimer = setInterval(() => {
-            setProductIndex((prev) => (prev >= maxProductIndex ? 0 : prev + 1));
+            if (window.innerWidth >= 768) {
+                setProductIndex((prev) => (prev >= maxProductIndex ? 0 : prev + 1));
+            }
         }, 3000);
         return () => clearInterval(productTimer);
     }, [maxProductIndex]);
@@ -124,64 +126,64 @@ export default function Home() {
             </section>
 
             {/* Bottom Brand Heading */}
-            <section className="relative max-w-5xl mx-auto px-4 pt-6 pb-8 text-center overflow-hidden">
+            <section className="relative max-w-5xl mx-auto px-4 pt-6 pb-8 text-center overflow-hidden animate-fade-in-up">
                 <span
                     aria-hidden="true"
-                    className="pointer-events-none select-none absolute inset-x-0 top-1/2 -translate-y-1/2 text-6xl sm:text-9xl font-bold text-gray-100 tracking-wide"
+                    className="pointer-events-none select-none absolute inset-x-2 top-1/2 -translate-y-1/2 text-[43px] sm:text-9xl font-bold text-gray-100 tracking-wide whitespace-nowrap"
                 >
                     100% Trustable
                 </span>
-                <h1 className="relative text-4xl sm:text-5xl md:text-8xl font-serif italic text-[#74b049] tracking-wide">
+                <h1 className="relative text-3xl sm:text-5xl md:text-8xl font-serif italic text-[#74b049] tracking-wide whitespace-nowrap">
                     Wood Edge Tooling
                 </h1>
             </section>
 
             {/* 3-Step Trust / Feature Strip */}
-            <section className="max-w-7xl mx-auto px-4 pb-10">
+            <section className="max-w-7xl mx-auto px-4 pb-10 animate-fade-in-up">
                 <div className="border border-gray-200 bg-white grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-gray-200">
                     {/* Step 1 */}
-                    <div className="flex flex-col items-center justify-center py-8 px-6 text-center">
+                    <div className="flex flex-col items-center justify-center py-10 px-6 text-center transition-transform duration-300 hover:-translate-y-1">
                         <div className="flex items-center gap-4 mb-3">
-                            <span className="w-8 h-8 rounded-full bg-[#0046a6] text-white text-sm font-bold flex items-center justify-center">
+                            <span className="w-10 h-10 rounded-full bg-[#0046a6] text-white text-base font-bold flex items-center justify-center">
                                 1
                             </span>
-                            <svg className="w-10 h-10 text-gray-500" viewBox="0 0 24 24" fill="currentColor">
+                            <svg className="w-12 h-12 text-gray-500" viewBox="0 0 24 24" fill="currentColor">
                                 <path d="M20 7h-3V4a1 1 0 00-1-1H8a1 1 0 00-1 1v3H4a1 1 0 00-1 1v11a2 2 0 002 2h14a2 2 0 002-2V8a1 1 0 00-1-1zM9 5h6v2H9V5zm6 10h-2v2h-2v-2H9v-2h2v-2h2v2h2v2z" />
                             </svg>
                         </div>
-                        <p className="text-sm font-bold tracking-wide text-gray-800 uppercase">
+                        <p className="text-base font-bold tracking-wide text-gray-800 uppercase">
                             FULL STAMPED PRODUCT
                         </p>
                     </div>
 
                     {/* Step 2 */}
-                    <div className="flex flex-col items-center justify-center py-8 px-6 text-center">
+                    <div className="flex flex-col items-center justify-center py-10 px-6 text-center transition-transform duration-300 hover:-translate-y-1">
                         <div className="flex items-center gap-4 mb-3">
-                            <span className="w-8 h-8 rounded-full bg-[#0046a6] text-white text-sm font-bold flex items-center justify-center">
+                            <span className="w-10 h-10 rounded-full bg-[#0046a6] text-white text-base font-bold flex items-center justify-center">
                                 2
                             </span>
-                            <svg className="w-10 h-10 text-gray-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
+                            <svg className="w-12 h-12 text-gray-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
                                 <rect x="3" y="4" width="18" height="17" rx="2" />
                                 <path d="M16 2v4M8 2v4M3 10h18" />
                                 <path d="M9 15l2 2 4-4" strokeLinecap="round" strokeLinejoin="round" />
                             </svg>
                         </div>
-                        <p className="text-sm font-bold tracking-wide text-gray-800 uppercase">
+                        <p className="text-base font-bold tracking-wide text-gray-800 uppercase">
                             PLACE AND DELIVERY ON TIME
                         </p>
                     </div>
 
                     {/* Step 3 */}
-                    <div className="flex flex-col items-center justify-center py-8 px-6 text-center">
+                    <div className="flex flex-col items-center justify-center py-10 px-6 text-center transition-transform duration-300 hover:-translate-y-1">
                         <div className="flex items-center gap-4 mb-3">
-                            <span className="w-8 h-8 rounded-full bg-[#0046a6] text-white text-sm font-bold flex items-center justify-center">
+                            <span className="w-10 h-10 rounded-full bg-[#0046a6] text-white text-base font-bold flex items-center justify-center">
                                 3
                             </span>
-                            <svg className="w-11 h-10 text-gray-500" viewBox="0 0 24 24" fill="currentColor">
+                            <svg className="w-14 h-12 text-gray-500" viewBox="0 0 24 24" fill="currentColor">
                                 <path d="M3 4h12v11H3V4zm13 4h3.5l2.5 3.5V15h-6V8zM6.5 19a2 2 0 110-4 2 2 0 010 4zm11 0a2 2 0 110-4 2 2 0 010 4z" />
                             </svg>
                         </div>
-                        <p className="text-sm font-bold tracking-wide text-gray-800 uppercase">
+                        <p className="text-base font-bold tracking-wide text-gray-800 uppercase">
                             SHIPPING IN THE INDIA
                         </p>
                     </div>
@@ -221,20 +223,20 @@ export default function Home() {
                             {BEST_PRODUCTS.map((product) => (
                                 <div
                                     key={product.id}
-                                    className="w-full sm:w-1/2 lg:w-1/4 shrink-0 px-2"
+                                    className="w-1/2 lg:w-1/4 shrink-0 px-1.5 sm:px-2"
                                 >
                                     <div
-                                        className={`group bg-white p-3 transition-all ${product.featured
+                                        className={`group bg-white p-2 sm:p-3 transition-all duration-300 hover:-translate-y-1 ${product.featured
                                             ? 'border border-gray-200 shadow-sm'
-                                            : 'border border-transparent hover:border-gray-200 hover:shadow-sm'
+                                            : 'border border-transparent hover:border-gray-200 hover:shadow-md'
                                             }`}
                                     >
-                                        <div className="relative h-72 bg-white flex items-center justify-center overflow-hidden">
+                                        <div className="relative h-80 sm:h-72 bg-white flex items-center justify-center overflow-hidden">
                                             {/* Product Image */}
                                             <img
                                                 src={product.image}
                                                 alt={product.title}
-                                                className="max-h-64 w-auto object-contain"
+                                                className="w-full max-h-76 sm:max-h-64 object-contain transition-transform duration-300 group-hover:scale-105"
                                             />
 
                                             {/* Zoom Icon */}
