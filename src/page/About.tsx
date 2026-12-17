@@ -1,6 +1,7 @@
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import about from '../assets/woodabout.jpg';
+
 export default function About() {
     return (
         <div className="min-h-screen bg-white text-gray-800 font-sans">

@@ -139,9 +139,9 @@ export default function Home() {
             </section>
 
             {/* 3-Step Trust / Feature Strip */}
-            <section className="max-w-7xl mx-auto px-4 pb-10 animate-fade-in-up">
+            {/* <section className="max-w-7xl mx-auto px-4 pb-10 animate-fade-in-up">
                 <div className="border border-gray-200 bg-white grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-gray-200">
-                    {/* Step 1 */}
+                 
                     <div className="flex flex-col items-center justify-center py-10 px-6 text-center transition-transform duration-300 hover:-translate-y-1">
                         <div className="flex items-center gap-4 mb-3">
                             <span className="w-10 h-10 rounded-full bg-[#0046a6] text-white text-base font-bold flex items-center justify-center">
@@ -156,7 +156,7 @@ export default function Home() {
                         </p>
                     </div>
 
-                    {/* Step 2 */}
+                  
                     <div className="flex flex-col items-center justify-center py-10 px-6 text-center transition-transform duration-300 hover:-translate-y-1">
                         <div className="flex items-center gap-4 mb-3">
                             <span className="w-10 h-10 rounded-full bg-[#0046a6] text-white text-base font-bold flex items-center justify-center">
@@ -173,7 +173,7 @@ export default function Home() {
                         </p>
                     </div>
 
-                    {/* Step 3 */}
+                  
                     <div className="flex flex-col items-center justify-center py-10 px-6 text-center transition-transform duration-300 hover:-translate-y-1">
                         <div className="flex items-center gap-4 mb-3">
                             <span className="w-10 h-10 rounded-full bg-[#0046a6] text-white text-base font-bold flex items-center justify-center">
@@ -188,7 +188,7 @@ export default function Home() {
                         </p>
                     </div>
                 </div>
-            </section>
+            </section> */}
 
             {/* Best Products Section */}
             <section className="max-w-7xl mx-auto px-4 pb-16">
